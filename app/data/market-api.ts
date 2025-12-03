@@ -12,7 +12,7 @@ import {
   type ProductDetailModel
 } from './generated/market-client';
 
-export const MARKET_URL = 'https://market.axonivy.com';
+export const MARKET_URL = 'http://10.193.8.78:4500';
 
 const useMarketApi = () => {
   return { queryKey: ['market'], headers: { 'X-Requested-By': 'ivy', ...headers(`${MARKET_URL}/marketplace-service`) } };
