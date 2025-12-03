@@ -2,7 +2,7 @@ import { reactRouter } from '@react-router/dev/vite';
 import { type ProxyOptions, defineConfig } from 'vite';
 import tsconfigPaths from 'vite-tsconfig-paths';
 
-const ENGINE_URL = process.env.BASE_URL ?? 'http://localhost:8080/';
+const ENGINE_URL = process.env.BASE_URL ?? 'http://localhost:8081/';
 const WEBSOCKET_PROXY: ProxyOptions = {
   target: ENGINE_URL,
   ws: true
